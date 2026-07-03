@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Receipt Background Shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,24h40c2,0 4,2 4,4v56c0,2 -2,4 -4,4h-40c-2,0 -4,-2 -4,-4v-56c0,-2 2,-4 4,-4z"
+        android:alpha="0.2"/>
+
+    <!-- Receipt Lines -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M40,35h28 M40,45h20 M40,55h28 M40,65h15"
+        android:strokeLineCap="round"/>
+
+    <!-- Camera Body -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:pathData="M44,48h20c3,0 5,2 5,5v18c0,3 -2,5 -5,5h-20c-3,0 -5,-2 -5,-5v-18c0,-3 2,-5 5,-5z"
+        android:fillColor="#1A73E8"/>
+
+    <!-- Camera Lens -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M54,62m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+
+    <!-- Camera Top -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,48l2,-4h8l2,4z" />
+
+</vector>
