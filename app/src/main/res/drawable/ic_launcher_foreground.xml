@@ -5,35 +5,52 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Receipt Background Shape -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M34,24h40c2,0 4,2 4,4v56c0,2 -2,4 -4,4h-40c-2,0 -4,-2 -4,-4v-56c0,-2 2,-4 4,-4z"
-        android:alpha="0.2"/>
+    <!-- Scale down elements to fit within the safe zone (centered 72dp area) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.65"
+        android:scaleY="0.65">
 
-    <!-- Receipt Lines -->
-    <path
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="2"
-        android:pathData="M40,35h28 M40,45h20 M40,55h28 M40,65h15"
-        android:strokeLineCap="round"/>
+        <!-- Receipt Silhouette -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,20h48v60l-6,-4l-6,4l-6,-4l-6,4l-6,-4l-6,4l-6,-4l-6,4z" />
 
-    <!-- Camera Body -->
-    <path
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="3.5"
-        android:pathData="M44,48h20c3,0 5,2 5,5v18c0,3 -2,5 -5,5h-20c-3,0 -5,-2 -5,-5v-18c0,-3 2,-5 5,-5z"
-        android:fillColor="#1A73E8"/>
+        <!-- Receipt Internal Lines (Text) -->
+        <path
+            android:strokeColor="#E0E0E0"
+            android:strokeWidth="2"
+            android:pathData="M38,32h32 M38,42h20 M38,52h28 M38,62h15"
+            android:strokeLineCap="round"/>
 
-    <!-- Camera Lens -->
-    <path
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="2.5"
-        android:pathData="M54,62m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+        <!-- Scanning Beam (AI Effect) -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M25,48h58v3h-58z"
+            android:alpha="0.8"/>
 
-    <!-- Camera Top -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M48,48l2,-4h8l2,4z" />
+        <!-- Glow around scan line -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M25,46h58v7h-58z"
+            android:alpha="0.2"/>
+
+        <!-- Simple Camera/Lens Icon on corner -->
+        <group
+            android:translateX="68"
+            android:translateY="20">
+            <path
+                android:fillColor="#0052CC"
+                android:pathData="M0,0h20v20h-20z" />
+            <path
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="2"
+                android:pathData="M4,10a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M10,10m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+        </group>
+    </group>
 
 </vector>
